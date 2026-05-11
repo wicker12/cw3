@@ -2,7 +2,7 @@
  * Name as used as title for the main page
  * @type {string}
  */
-var title = 'Text-to-Image Generation Literature Browser';
+var title = 'Self-Supervised and Semantics-Aware Methods for Text-to-Image Synthesis: A Literature Review';
 
 /**
  * Relative path to the data directory
@@ -50,7 +50,7 @@ var editable = false;
  * @type {{html: string, id: string}}
  */
 var paper = {
-    html: 'COMP4126 Coursework 3 literature collection on text-to-image generation.',
+    html: 'COMP4126 Coursework 3 companion page for a literature review on self-supervised and semantics-aware text-to-image synthesis.',
     id: null
 };
 

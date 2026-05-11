@@ -1,8 +1,8 @@
-# Text-to-Image Generation Literature Browser
+# Self-Supervised and Semantics-Aware Text-to-Image Synthesis Literature Browser
 
-This repository hosts a customised SurVis literature browser for a COMP4126 Coursework 3 literature review on text-to-image generation.
+This repository hosts a customised SurVis literature browser for a COMP4126 Coursework 3 literature review titled **Self-Supervised and Semantics-Aware Methods for Text-to-Image Synthesis: A Literature Review**.
 
-The collection currently contains 12 papers covering GAN-based synthesis, CLIP-based text-image alignment, and diffusion-based image generation.
+The collection currently contains 12 papers covering GAN-based synthesis, CLIP-based semantic alignment, self-supervised training, and diffusion-based image generation.
 
 ## Public Page
 

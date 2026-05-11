@@ -2,7 +2,7 @@
     "li2019controlgan": {
         "author": "Li, Bowen and Qi, Xiaojuan and Lukasiewicz, Thomas and Torr, Philip H. S.",
         "booktitle": "Advances in Neural Information Processing Systems",
-        "doi": "10.5555/3454287.3454472",
+        "doi": "10.48550/arXiv.1909.07083",
         "keywords": "GAN, controllable-generation, word-level-control, perceptual-loss",
         "title": "Controllable Text-to-Image Generation",
         "type": "inproceedings",
@@ -41,7 +41,7 @@
     "reed2016generative": {
         "author": "Reed, Scott and Akata, Zeynep and Yan, Xinchen and Logeswaran, Lajanugen and Schiele, Bernt and Lee, Honglak",
         "booktitle": "Proceedings of the 33rd International Conference on Machine Learning",
-        "doi": "10.5555/3045390.3045503",
+        "doi": "10.48550/arXiv.1605.05396",
         "keywords": "GAN, text-to-image, conditional-generation, baseline",
         "pages": "1060--1069",
         "title": "Generative Adversarial Text to Image Synthesis",
